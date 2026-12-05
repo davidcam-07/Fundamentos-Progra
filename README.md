@@ -2,7 +2,7 @@
 Mi github de la clase de Fundamentos de la programación.
 Las criptomonedas son conocidas por ser un activo financiero que es de los más volatiles existentes, lo que significa que de un minuto a otro puede haber un cambio grande en su valor, lo que hace que si quieres visualizar varias monedas termines cansado de tener varias graficas abiertas, o no podrás prestarle la atención necesaria a cada una. Este proyecto lo hago porque me interesa poder ver datos en tiempo real con un equipo hecho pro mí, así como ver el análisis de tendencias en una interfaz visual y aplicar algunos de los conocimientos de POO que ya tengo. Esto tiene el fin de poder ayudar a una persona a monitorear el valor de su portafolio y recibir alertas cuando un valor cruce cierto precio marcado.
 
-**ALGORITMO**
+## ALGORITMO
 ```text
 Entradas
 
@@ -111,7 +111,7 @@ Notas:
 
 - **Se necesita internet** para consultar los precios. Sin conexión el programa sigue funcionando: muestra un aviso y las opciones que no dependen de los precios (1, 2, 3, 4, 7 y 8) se pueden usar normalmente.
 - **API key (opcional):** por defecto `API_KEY = "TU_API_KEY"`, y en ese caso se usa la API pública de CoinGecko sin llave, que tiene límites de consultas más estrictos. Quien tenga una llave gratuita del plan Demo puede escribirla en esa constante.
-- 
+
 ## Funciones del API de Python utilizadas
 
 | Función | Para qué se usa | Referencia |
