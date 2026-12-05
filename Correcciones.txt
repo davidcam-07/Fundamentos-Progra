@@ -1,0 +1,11 @@
+Reevaluación de Correcciones
+1. Avance 1 - Planteamiento de la situación problema (README.md):
+- Corrección realizada: Se actualizó y amplió el archivo README.md para detallar de forma clara el contexto del problema.
+- La Corrección está directamente en el README
+
+2. Avance 6 - Usa la forma más a apropiada al problema para guardar los datos (listas):
+- Este avance no se logro a enviar a tiempo en Canvas pero hice la entrega a tiempo el 25 de octubre que era la fecha limite. La opción pedida se implemento pero no se entrego a tiempo en Canvas el Link.
+
+3. Avance 9 - Lectura y escritura de archivos locales (monitor_cripto.py e inversiones.txt):
+- Corrección realizada: Se incorporó el archivo `inversiones.txt` dentro del repositorio y se implementó la función `cargar_inversiones()`, la cual lee dicho archivo, valida su formato y extrae los datos de los activos (nombre, identificador de API, monto invertido y precio de compra) para alimentar todos los cálculos del portafolio y las consultas a la API, manteniendo además la exportación de resultados en `reporte.txt` mediante `exportar_reporte()`.
+- La corrección especifica se hizo como un commit de "Avance entrega 9" donde se implemento al código directamente lo que faltaba para poder revisarlo rápido. Ese cambio se quedo para la version final de igual manera.
